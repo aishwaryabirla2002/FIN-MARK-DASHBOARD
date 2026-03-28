@@ -1,0 +1,19 @@
+Indicator,Value,Unit,Change,Signal,Source,Date
+NIFTY 50 Close,23306.45,Index Pts,+1.72%,Neutral,NSE,25-Mar-26
+Sensex Close,75273.45,Index Pts,+1.63%,Neutral,BSE,25-Mar-26
+India VIX,24.64,Index Pts,-0.40%,Caution,NSE,25-Mar-26
+Brent Crude,98.91,USD/barrel,-9.8%,Watch,MCX,26-Mar-26
+USD/INR,93.87,Rs per USD,+0.06%,Bearish,RBI,26-Mar-26
+Gold Price,4457.4,USD/oz,+1.10%,Bullish,COMEX,27-Mar-26
+RBI Repo Rate,5.5,% pa,-100bps,Bullish,RBI MPC,Feb-26
+10Y GSec Yield,6.82,% pa,-0.12%,Neutral,RBI,25-Mar-26
+India GDP Growth FY26E,7.3,% YoY,+0.3pp,Bullish,IMF/RBI,FY26
+CPI Inflation,3.84,% YoY,-0.28pp,Bullish,MoSPI,Feb-26
+HSBC PMI Composite,56.5,Index,-2.4pt,Neutral,S&P Global,Mar-26
+BSE Market Cap,430.99,Lakh Cr,+1.85%,Neutral,BSE,25-Mar-26
+FII MTD Flow (Mar),-88180,Rs Crore,N/A,Bearish,NSDL,Mar-26
+DII MTD Flow (Mar),42840,Rs Crore,N/A,Bullish,SEBI,Mar-26
+Nifty PE,17.5,x,-2.1x,Bullish,NSE,25-Mar-26
+Nifty PB,3.52,x,-0.4x,Neutral,NSE,25-Mar-26
+SIP Monthly Flow,26000,Rs Crore,+8.4%,Bullish,AMFI,Feb-26
+US 10Y Treasury,4.416,% pa,+0.09%,Bearish,Bloomberg,27-Mar-26
